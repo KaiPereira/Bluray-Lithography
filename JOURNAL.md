@@ -37,7 +37,7 @@ I've gone ahead and ordered a full Xbox 360 DVD player on Ebay and now I just ne
 
 Now buying triple band laser glasses is pretty difficult, so I'm just going to get dual band for the red and violet laser and worry about the IR features later because there's nothing I actually *need* it for right now. 
 
-### Laser glasses
+## Laser glasses
 
 Now a quick overview about how laser glass ratings work...
 
@@ -46,13 +46,22 @@ Now a quick overview about how laser glass ratings work...
 	1. OD 1 blocks 90% of power, 10% transmitted
 	2. OD 3 blocks 99.9% of power, 0.1% transmitted
 	3. OD 4 blocks 99.99% of power, 0.01% transmitted
+	4. Etc.
 
 ODs interesting though because it doesn't typically have a duration guarantee implemented in the rating so a high OD rating can melt in milliseconds. OD is typically used in North America while LB (EN 207 scale) is required in Europe which accounts for durability too and measures both the frame and not just the lens strength and must survive at least 5 seconds continuous of a laser. 
+
+The transmitted power's danger is dependent on the wavelength too though and we represent this using energy per photon or eV. Violet photons carry 60% more energy (about 3eV vs 1.9eV) so we need to account for this when choosing the OD for our goggles, but to be fair, with the logarithmic scale, it doesn't make a crazy large difference.
+
+One of the more important factors though is your blink reflex based off of the light. A red laser is bright enough to trigger a fast blink reflex, but a violet one sits at the edge of our vision so it likely won't, so it's more important to have more protection. 
+
+Anyways, class 2 lasers aren't considered a hazard and are typically 1mW of continuous-wave light from 400 - 700nm, so we should get laser goggles that decrease the 100mW light of our violet laser, down to at least this mark, which means we should get at least OD3.5 to be safe but OD4 would be even better especially because you might not notice a stray violet beam and the same pretty much for red lasers. 
 
 ## Awesome Sources:
 
 This is a collection of all the resources I've found really cool during this project:
-- https://www.sciencedirect.com/science/article/abs/pii/S0143816611003617
-- https://docs.hackerfab.org/home and their discord server!
-- https://scholar.google.com/citations?user=0sqEbLEAAAAJ&hl=en
+- https://www.sciencedirect.com/science/article/abs/pii/S0143816611003617 - Using the PHR-803T for photolithography but with a separate XY stage
+- https://docs.hackerfab.org/home the lithography hackers and their discord server!
+- https://scholar.google.com/citations?user=0sqEbLEAAAAJ&hl=en - Edwin En-Te Hwu, a great researcher of DVD players and a collection of his publications
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC6066758/ - turning the PHR-803T into a laser scanning microscope
+- https://www.loneoceans.com/projects/project405/ - great site for understanding the PHR-803T and the KES 400A if you're looking at that laser diode too
 
